@@ -49,7 +49,7 @@ export const BUSINESS_INFO = {
     {days: 'Tuesday, Wednesday, Thursday, Friday', hours: '7:30 AM - 11:00 PM'},
   ],
   heroImage: '/src/assets/images/hero_luxury_interior_1795848455356.jpg',
-  aboutImage: '/assets/aistudio/hh_cc53ceed.jpg',
+  aboutImage: '/src/assets/images/hero_luxury_interior_1795848455356.jpg',
   ctaImage: '/src/assets/images/led_feature_wall_1795848458155.jpg',
 } as const;
 
